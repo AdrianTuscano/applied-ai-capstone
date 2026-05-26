@@ -77,3 +77,6 @@ What Claude proposed: an AdminRoute guard that redirects non-admins to home, an 
 What I changed before approving: added a confirm dialog on delete/ban/reset so an accidental click doesn't nuke everything, and made pinned debates visually distinct in the feed with a small pin icon
 Verification: tried hitting /admin as a non-admin (redirected), deleted a debate (gone from feed), banned a user (couldn't log in as them), pinned a debate (appeared at top of feed), resized the window to ~375px (layout held up), hit reset (seeds returned)
 One thing I learned: destructive actions need friction — Claude's first pass had instant deletes and I would've blown away my own test data five times during verification if I hadn't added the confirms
+
+AI Workflow:
+I used claude chat to help create tasks and with idea generation along with its capabilities when deciding what tech stack to use for the project. I then used claude code to actually build most of the code that I am pushing making sure to keep its context specifically on a single task and also getting it to generate tests in a new session. I then used copilot to go through and review the logic and write some of the crucial tests.  
